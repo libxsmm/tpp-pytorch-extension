@@ -1,4 +1,4 @@
-transformers==5.13.0
+transformers
 sentencepiece
 psutil
 accelerate

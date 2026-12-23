@@ -1,2 +1,2 @@
-transformers==5.13.0
+transformers
 mlperf-logging @ git+https://github.com/mlperf/logging
